@@ -1,5 +1,11 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://owncast.leshkov.su/logo" group-title="Chatting",Owncast Server hosted by Leshkov
+https://owncast.leshkov.su/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://live.iolambc.com/logo" group-title="church",Live.IolaMBC.com
+https://live.iolambc.com/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://live.junglekitten.nl/logo" group-title="dj sets",JungleTV brought to you by JUNGLEKITTEN.
 https://live.junglekitten.nl/hls/stream.m3u8
 
@@ -14,6 +20,9 @@ https://stream.ijmond360.it/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://wochenschautv.com/logo" group-title="movies",Wochenschau TV
 https://wochenschautv.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://demolitionhq.fm/logo" group-title="Music",01000100 01100101 01101101 01101111 01101100 01101001 01110100 01101001 01101111 01101110 01001000 01010001
+https://demolitionhq.fm/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://watch.chiptune.fm/logo" group-title="Music",24/7 Chiptune Radio
 https://watch.chiptune.fm/hls/stream.m3u8
@@ -78,9 +87,6 @@ https://tv.mthrbord.com/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://radio.worldofdjschannel.com.br/logo" group-title="Music",World Of Djs Channel
 https://radio.worldofdjschannel.com.br/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://ocp.media-zoetermeer.nl/logo" group-title="nederland",Media Zoetermeer TV
-https://ocp.media-zoetermeer.nl/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://watch.owncast.online/logo" group-title="owncast",Owncast TV
 https://watch.owncast.online/hls/stream.m3u8
 
@@ -95,9 +101,6 @@ https://telebulbo.sinistraverso.org/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://rtv.opensalerno.it/logo" group-title="salerno",RTV OpenSalerno
 https://rtv.opensalerno.it/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://live.88x31.app/logo" group-title="streaming",88x31 TV
-https://live.88x31.app/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://tv.channel62online.com/logo" group-title="streaming",Channel 62 - UHF Indie Television Re-Creation
 https://tv.channel62online.com/hls/stream.m3u8
@@ -150,9 +153,6 @@ https://theupperleft.thesprawl.online/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://topisclub.duckdns.org/logo" group-title="streaming",Top.IS.Club
 https://topisclub.duckdns.org/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://stream.cosigo.io/logo" group-title="streaming",Welcome to the COSIGO™ live stream. Discussion of the silver-backed ERC-20 token system and how communities can operate independent COSIGO satellite networks issuing their own tokens — for example COSIGO_youruniquetokennamehere.
-https://stream.cosigo.io/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://live.omroepnet.nl/logo" group-title="streaming",XON
 https://live.omroepnet.nl/hls/stream.m3u8
 
@@ -179,9 +179,6 @@ https://live.verniy.tv/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://tv.taina.net.br/logo" group-title="tv taina",TV Taina
 https://tv.taina.net.br/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://owncast.satumaja.fi/logo" group-title="Video Games",Captain Cave Official stream
-https://owncast.satumaja.fi/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://otcs.minuspoint.com/logo" group-title="Video Games",The Old Timey Computer Show
 https://otcs.minuspoint.com/hls/stream.m3u8
