@@ -3,5 +3,11 @@
 #EXTINF:-1 tvg-logo="https://cartooncartoons.thatsoretro.com/logo",Toonami & Adult Swim Live
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://owncast.satumaja.fi/logo",Captain Cave Official stream
-https://owncast.satumaja.fi/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://live.viscogliosi-pate.com/logo",Jean
+https://live.viscogliosi-pate.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://cassperialtv.cyrustechnologies.ca/logo",Cassperial Streaming Platform
+https://cassperialtv.cyrustechnologies.ca/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://streamlive.ntrx.top/logo",NOTORIEX LEGACY Streaming
+https://streamlive.ntrx.top/hls/stream.m3u8
