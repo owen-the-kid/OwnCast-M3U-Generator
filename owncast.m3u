@@ -1,8 +1,5 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://owncast.leshkov.su/logo" group-title="Chatting",Owncast Server hosted by Leshkov
-https://owncast.leshkov.su/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://live.iolambc.com/logo" group-title="church",Live.IolaMBC.com
 https://live.iolambc.com/hls/stream.m3u8
 
@@ -15,11 +12,14 @@ https://toninhos.tv.br/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://intergalactic.fm/sites/default/files/styles/thumbnail/public/2023-07/MTV.logo_.no_.tx_.png" group-title="entertainment",IFM - MurderCapital TV
 https://intergalactic.tv/live/smil:mtv.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://live.dlsloop.tv/logo" group-title="gaming",Arcden
+https://live.dlsloop.tv/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://stream.ijmond360.it/logo" group-title="ijmond360",IJmond 360 Live Stream
 https://stream.ijmond360.it/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://stream.getcloud.info/logo" group-title="insects",Cruentatus
-https://stream.getcloud.info/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://live.sekyvp.com/logo" group-title="linux",Open Source Tonight
+https://live.sekyvp.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://wochenschautv.com/logo" group-title="movies",Wochenschau TV
 https://wochenschautv.com/hls/stream.m3u8
@@ -69,14 +69,14 @@ https://www.liverobradio204.com/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="http://live.rokjok.fm/logo" group-title="Music",RokJok.FM
 http://live.rokjok.fm/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://tv.sleutelstad.nl/logo" group-title="Music",Sleutelstad TV
+https://tv.sleutelstad.nl/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://watch.stevensonmediagroup.ca/logo" group-title="Music",SMG TV
 https://watch.stevensonmediagroup.ca/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://tv.theindiebeat.fm/logo" group-title="Music",The Indie Beat Television
 https://tv.theindiebeat.fm/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://stream.mxtthxw.art/logo" group-title="Music",The Kalimera Show!
-https://stream.mxtthxw.art/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://live.uaena.info/logo" group-title="Music",Uaena.info Live
 https://live.uaena.info/hls/stream.m3u8
@@ -89,6 +89,9 @@ https://tv.mthrbord.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://radio.worldofdjschannel.com.br/logo" group-title="Music",World Of Djs Channel
 https://radio.worldofdjschannel.com.br/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://tv.nilustv.com/logo" group-title="nilustv",NilusTV
+https://tv.nilustv.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://watch.owncast.online/logo" group-title="owncast",Owncast TV
 https://watch.owncast.online/hls/stream.m3u8
@@ -108,12 +111,6 @@ https://telebulbo.sinistraverso.org/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://rtv.opensalerno.it/logo" group-title="salerno",RTV OpenSalerno
 https://rtv.opensalerno.it/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://live.88x31.app/logo" group-title="streaming",88x31 TV
-https://live.88x31.app/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://owncast.bowlafterbowl.com/logo" group-title="streaming",Bowl After Bowl
-https://owncast.bowlafterbowl.com/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://tv.channel62online.com/logo" group-title="streaming",Channel 62 - UHF Indie Television Re-Creation
 https://tv.channel62online.com/hls/stream.m3u8
 
@@ -129,6 +126,9 @@ https://silo.ffmuc.net/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://online.geyetv.com/logo" group-title="streaming",G Eye TV Africa - SEE IT ALL KNOW IT ALL
 https://online.geyetv.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://gamesmaster.uk/logo" group-title="streaming",GamesMaster
+https://gamesmaster.uk/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://live.gmpclive.com/logo" group-title="streaming",GMPCLive
 https://live.gmpclive.com/hls/stream.m3u8
 
@@ -137,6 +137,9 @@ https://tv.kenobisboch.it/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://leighton.prcht.host/logo" group-title="streaming",Leighton Media Live
 https://leighton.prcht.host/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://live.themakerdad.com/logo" group-title="streaming",Maker Dad Live
+https://live.themakerdad.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://admin.mcoctv.us/logo" group-title="streaming",Manhattan Church TV
 https://admin.mcoctv.us/hls/stream.m3u8
@@ -152,6 +155,9 @@ https://stream.radiohoogeveen.nl/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://live.retrostrange.com/logo" group-title="streaming",RetroStrange TV
 https://live.retrostrange.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://live.otternet.se/logo" group-title="streaming",Rävgrävlan Live Server
+https://live.otternet.se/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://stream.schwwaaa.net/logo" group-title="streaming",schwwaaa Live!
 https://stream.schwwaaa.net/hls/stream.m3u8
@@ -192,6 +198,9 @@ https://live.verniy.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://tv.taina.net.br/logo" group-title="tv taina",TV Taina
 https://tv.taina.net.br/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://live.allykotetsu.com/logo" group-title="Video Games",Ally Kotetsu
+https://live.allykotetsu.com/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://otcs.minuspoint.com/logo" group-title="Video Games",The Old Timey Computer Show
 https://otcs.minuspoint.com/hls/stream.m3u8
 
@@ -201,23 +210,20 @@ https://mex.ccap.site/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://nyc.ccap.site/logo" group-title="Uncategorized",CCAP TEACHING SERVICE
 https://nyc.ccap.site/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="http://live.thechampionstreamtwo.com/logo" group-title="Uncategorized",CFTV LIVE
-http://live.thechampionstreamtwo.com/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://my.webt.us/logo" group-title="Uncategorized",COMMUNITY FREE ..by us for us
 https://my.webt.us/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://cooperpark.us/logo" group-title="Uncategorized",cooperpark teaching network
 https://cooperpark.US/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://myddptv.online/logo" group-title="Uncategorized",DDPTV ONLINE
-https://myddptv.online/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://sa.ccap.site/logo" group-title="Uncategorized",RSA CHAPTER LIVE INFO
 https://sa.ccap.site/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://owncast3.zuidwest.cloud/logo" group-title="Uncategorized",Rucphen RTV
 https://owncast3.zuidwest.cloud/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://sheridanmedia.tv/logo" group-title="Uncategorized",Sheridan Media TV
+https://Sheridanmedia.tv/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://myliveisoc.live/logo" group-title="Uncategorized",Streaming u Project
 https://myliveisoc.live/hls/stream.m3u8
