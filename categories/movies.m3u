@@ -3,5 +3,11 @@
 #EXTINF:-1 tvg-logo="https://live.retrostrange.com/logo",RetroStrange TV
 https://live.retrostrange.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://lucidtv.duckdns.org/logo",Lucid TV
+http://lucidtv.duckdns.org/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://watch.stevensonmediagroup.ca/logo",SMG TV
+https://watch.stevensonmediagroup.ca/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BBxuA9d.png",Toonami Aftermath Movies
 http://api.toonamiaftermath.com:3000/movies/playlist.m3u8
