@@ -12,6 +12,9 @@ https://live.smittystream.com/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://www.liverobradio204.com/logo",Rob Radio 204 - Live in Winnipeg
 https://www.liverobradio204.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://video.noderunnersradio.com/logo",Noderunners Radio
+https://video.noderunnersradio.com/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://video.lpam.be/logo",Radio Benelux Streaming
 https://video.lpam.be/hls/stream.m3u8
 
@@ -21,14 +24,11 @@ https://tv.justgospelrtv.co.za/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://lucidtv.stream/logo",[LucidTV]
 https://lucidtv.stream/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://stream.flash-radio.de/logo",Flash-Radio e.V.
-https://stream.flash-radio.de/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://video.noderunnersradio.com/logo",Noderunners Radio
-https://video.noderunnersradio.com/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="http://live.rokjok.fm/logo",RokJok.FM
 http://live.rokjok.fm/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://stream.flash-radio.de/logo",Flash-Radio e.V.
+https://stream.flash-radio.de/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://tv.kittiwake-radio.eu/logo",Radio Kittiwake
 https://tv.kittiwake-radio.eu/hls/stream.m3u8
