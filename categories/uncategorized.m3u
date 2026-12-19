@@ -15,9 +15,6 @@ https://nyc.ccap.site/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://zam.ccap.site/logo",ZAMBIA TEACHING NETWORK
 https://zam.ccap.site/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://sa.ccap.site/logo",RSA CHAPTER LIVE INFO
-https://sa.ccap.site/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://cooperpark.us/logo",cooperpark teaching network
 https://cooperpark.US/hls/stream.m3u8
 
@@ -26,6 +23,9 @@ https://owncast3.zuidwest.cloud/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://mex.ccap.site/logo",CCAP TEACHING NETWORK SERVICE
 https://mex.ccap.site/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://sa.ccap.site/logo",RSA CHAPTER LIVE INFO
+https://sa.ccap.site/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://myddptv.online/logo",DDPTV ONLINE
 https://myddptv.online/hls/stream.m3u8
