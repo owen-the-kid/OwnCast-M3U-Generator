@@ -1,7 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://live.fdavdayton.org/logo",FDAV Live
-https://live.fdavdayton.org/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://tv.justgospelrtv.co.za/logo",JustGospel TV and Radio
+https://tv.justgospelrtv.co.za/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://video.myocci.net/logo",MyOCCI Live Streaming
 https://video.myocci.net/hls/stream.m3u8
