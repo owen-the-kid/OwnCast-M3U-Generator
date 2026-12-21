@@ -1,5 +1,8 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://myliveisoc.live/logo",Streaming u Project
+https://myliveisoc.live/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://sheridanmedia.tv/logo",Sheridan Media TV
 https://Sheridanmedia.tv/hls/stream.m3u8
 
@@ -8,15 +11,6 @@ https://myddptv.site/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://my.webt.us/logo",COMMUNITY FREE ..by us for us
 https://my.webt.us/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://cast.saygex.cloud/logo",Saygex Stream
-https://cast.saygex.cloud/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://cooperpark.us/logo",cooperpark teaching network
-https://cooperpark.US/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://myliveisoc.live/logo",Streaming u Project
-https://myliveisoc.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://owncast3.zuidwest.cloud/logo",Rucphen RTV
 https://owncast3.zuidwest.cloud/hls/stream.m3u8
@@ -29,3 +23,6 @@ https://mex.ccap.site/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://myddptv.online/logo",DDPTV ONLINE
 https://myddptv.online/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://cooperpark.us/logo",cooperpark teaching network
+https://cooperpark.US/hls/stream.m3u8
