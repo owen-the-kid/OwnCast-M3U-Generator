@@ -1,7 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://nyc.ccap.site/logo",CCAP TEACHING SERVICE
-https://nyc.ccap.site/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://arm.ccap.site/logo",CCAP TEACHING SERVICE
 https://arm.ccap.site/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://nyc.ccap.site/logo",CCAP TEACHING SERVICE
+https://nyc.ccap.site/hls/stream.m3u8
