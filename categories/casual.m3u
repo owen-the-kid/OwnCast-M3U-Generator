@@ -1,0 +1,7 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://live.heikmike.com/logo",Heikmike
+https://live.heikmike.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://live.tommyswanson.fi/logo",Tommy's Cast
+https://live.tommyswanson.fi/hls/stream.m3u8
