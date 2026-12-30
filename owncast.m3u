@@ -1,5 +1,11 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://live.thegummiway.com/logo" group-title="art",Gummi TV
+https://live.thegummiway.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://col.ccap.site/logo" group-title="ccap",COL.CHAPTER TEACHING NETWORK
+https://col.ccap.site/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://owncast.leshkov.su/logo" group-title="Chatting",Owncast Server hosted by Leshkov
 https://owncast.leshkov.su/hls/stream.m3u8
 
@@ -26,9 +32,6 @@ https://arm.ccap.site/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://sa.ccap.site/logo" group-title="isoc",SA INTERNET CHAPTER SERVICE
 https://sa.ccap.site/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://wochenschautv.com/logo" group-title="movies",Wochenschau TV
-https://wochenschautv.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://watch.chiptune.fm/logo" group-title="Music",24/7 Chiptune Radio
 https://watch.chiptune.fm/hls/stream.m3u8
@@ -60,8 +63,17 @@ https://stream.flash-radio.de/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://intergalactic.fm/themes/custom/ifm/logo.svg" group-title="music",IFM - CBS TV
 https://intergalactic.tv/live/smil:tv.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://parachutelive.tv/logo" group-title="Music",Mind Drip Media
+https://parachutelive.tv/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://stream.monarkie.digital/logo" group-title="Music",Monarkie | Live Stream
+https://stream.monarkie.digital/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://video.noderunnersradio.com/logo" group-title="Music",Noderunners Radio
 https://video.noderunnersradio.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://owncast.eom.dev/logo" group-title="Music",Owncast
+https://owncast.eom.dev/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://tv.kittiwake-radio.eu/logo" group-title="Music",Radio Kittiwake
 https://tv.kittiwake-radio.eu/hls/stream.m3u8
@@ -90,9 +102,6 @@ https://radio.worldofdjschannel.com.br/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://watch.owncast.online/logo" group-title="owncast",Owncast TV
 https://watch.owncast.online/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://378833.xyz/logo" group-title="owncast",STUFF
-https://378833.xyz/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://cartooncartoons.thatsoretro.com/logo" group-title="owncast",Toonami & Adult Swim Live
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 
@@ -111,11 +120,20 @@ https://rtv.opensalerno.it/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://live.anna.nyc/logo" group-title="streaming",ANNA! LIVE
 https://live.anna.nyc/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://tavlive.com/logo" group-title="streaming",BAV Network
+https://tavlive.com/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://live2.beat-zentrale.de/logo" group-title="streaming",BZLOL Beat-Zentrale #24/7
 https://live2.beat-zentrale.de/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://ddptv.online/logo" group-title="streaming",CCAP TEACHING NETWORK SERVICE
+https://ddptv.online/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://nyc.ccap.site/logo" group-title="streaming",CCAP TEACHING SERVICE
 https://nyc.ccap.site/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://zam.ccap.site/logo" group-title="streaming",CCAP TEACHING SERVICE
+https://zam.ccap.site/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://tv.channel62online.com/logo" group-title="streaming",Channel 62 - UHF Indie Television Re-Creation
 https://tv.channel62online.com/hls/stream.m3u8
@@ -123,14 +141,23 @@ https://tv.channel62online.com/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://dormitorio.ibzguy.com/logo" group-title="streaming",Cámara del Dormitorio ó Jardín
 https://dormitorio.ibzguy.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://myddptv.xyz/logo" group-title="streaming",DDPTV LIVE  DJ Stream 24.7
+https://myddptv.xyz/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://online.geyetv.com/logo" group-title="streaming",G Eye TV Africa - SEE IT ALL KNOW IT ALL
 https://online.geyetv.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://gamesmaster.uk/logo" group-title="streaming",GamesMaster
+https://gamesmaster.uk/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://live.gmpclive.com/logo" group-title="streaming",GMPCLive Radio
 https://live.gmpclive.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://tv.kenobisboch.it/logo" group-title="streaming",Kenobisboch
 https://tv.kenobisboch.it/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://lordg6.onjase.quebec/logo" group-title="streaming",La Nuit du Lord
+https://lordg6.onjase.quebec/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://leighton.prcht.host/logo" group-title="streaming",Leighton Media Live
 https://leighton.prcht.host/hls/stream.m3u8
@@ -150,8 +177,14 @@ https://streamlive.ntrx.top/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://tvrestaurandovidas.ovalcast.com/logo" group-title="streaming",Radio y TV Restaurando Vidas
 https://tvrestaurandovidas.ovalcast.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://videostream.reality-sound.de/logo" group-title="streaming",Reality-Sound Videostream
+https://videostream.reality-sound.de/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://live.retrostrange.com/logo" group-title="streaming",RetroStrange TV
 https://live.retrostrange.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://live.otternet.se/logo" group-title="streaming",Rävgrävlan Live Server
+https://live.otternet.se/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://stream.schwwaaa.net/logo" group-title="streaming",schwwaaa Live!
 https://stream.schwwaaa.net/hls/stream.m3u8
@@ -165,14 +198,14 @@ https://theupperleft.thesprawl.online/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://topisclub.duckdns.org/logo" group-title="streaming",Top.IS.Club
 https://topisclub.duckdns.org/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://stream.cosigo.io/logo" group-title="streaming",Welcome to the COSIGO™ live stream. Discussion of the silver-backed ERC-20 token system and how communities can operate independent COSIGO satellite networks issuing their own tokens — for example COSIGO_youruniquetokennamehere.
+https://stream.cosigo.io/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://live.omroepnet.nl/logo" group-title="streaming",XON
 https://live.omroepnet.nl/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://arena.bawnet.io/logo" group-title="Tech",bawnet.io // The Arena
 https://arena.bawnet.io/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://live.expiredpopsicle.com/logo" group-title="Tech",Kiri Artemis [VTuber/Gamedev/Artist]
-https://live.expiredpopsicle.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BBxuA9d.png" group-title="toonami",Toonami Aftermath East
 http://api.toonamiaftermath.com:3000/est/playlist.m3u8
@@ -189,20 +222,17 @@ http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://live.verniy.tv/logo" group-title="tv",Bep
 https://live.verniy.tv/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://live.neris.zip/logo" group-title="Video Games",NERIS.EXE
-https://live.neris.zip/hls/stream.m3u8
-
 #EXTINF:-1 tvg-logo="https://otcs.minuspoint.com/logo" group-title="Video Games",The Old Timey Computer Show
 https://otcs.minuspoint.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://mex.ccap.site/logo" group-title="Uncategorized",CCAP TEACHING NETWORK SERVICE
 https://mex.ccap.site/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://myddptv.site/logo" group-title="Uncategorized",CHAC CHAPTER TEACHING NETWORK
+https://myddptv.site/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://my.webt.us/logo" group-title="Uncategorized",COMMUNITY FREE ..by us for us
 https://my.webt.us/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://cooperpark.us/logo" group-title="Uncategorized",cooperpark teaching network
-https://cooperpark.US/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://owncast3.zuidwest.cloud/logo" group-title="Uncategorized",Rucphen RTV
 https://owncast3.zuidwest.cloud/hls/stream.m3u8
@@ -212,6 +242,3 @@ https://Sheridanmedia.tv/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://myliveisoc.live/logo" group-title="Uncategorized",Streaming u Project
 https://myliveisoc.live/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://mywbai.us/logo" group-title="Uncategorized",WHCR LIVE STUDIO
-https://mywbai.us/hls/stream.m3u8
