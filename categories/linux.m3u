@@ -1,7 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://stream.ozoned.net/logo",Ozoned
-https://stream.ozoned.net/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://live.enoent.one/logo",ENOENT//LIVE
+https://live.enoent.one/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://owncast.eom.dev/logo",Owncast
 https://owncast.eom.dev/hls/stream.m3u8
