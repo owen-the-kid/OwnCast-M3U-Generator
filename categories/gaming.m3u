@@ -1,13 +1,13 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://live.gongo.tv/logo",Gongo
+https://live.gongo.tv/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://otcs.minuspoint.com/logo",The Old Timey Computer Show
 https://otcs.minuspoint.com/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://live.enoent.one/logo",ENOENT//LIVE
-https://live.enoent.one/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="https://live.icedream.tech/logo",Icedream Live
-https://live.icedream.tech/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://live.dlsloop.tv/logo",Arcden
+https://live.dlsloop.tv/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://owncast.eom.dev/logo",Owncast
 https://owncast.eom.dev/hls/stream.m3u8
