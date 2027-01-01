@@ -1,7 +1,16 @@
 #EXTM3U
 
+#EXTINF:-1 tvg-logo="https://cast.samsai.eu/logo",Samsai's Owncast
+https://cast.samsai.eu/hls/stream.m3u8
+
 #EXTINF:-1 tvg-logo="https://otcs.minuspoint.com/logo",The Old Timey Computer Show
 https://otcs.minuspoint.com/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://live.dlsloop.tv/logo",Arcden
-https://live.dlsloop.tv/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://anarchism.boats/logo",Accessible Anarchism (disabled and queer politics)
+https://anarchism.boats/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://owncast.astral0pitek.synology.me/logo",astral0pitek's Owncast server
+https://owncast.astral0pitek.synology.me/hls/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://live.neris.zip/logo",NERIS.EXE
+https://live.neris.zip/hls/stream.m3u8
